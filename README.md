@@ -73,6 +73,11 @@ Looking for a sample that has the following features?
 ### Wear
 * [Jetcaster - Wear](https://github.com/android/compose-samples/tree/3dbbf0912b57dacefcfb79191a2d7d6b053dadb8/Jetcaster/wear)
 
+## Cross-Platform Reference
+
+### HarmonyOS / 鸿蒙
+* [TypeNode Overview - Understanding HarmonyOS ArkUI for Compose Developers](docs/HARMONYOS_TYPENODE_OVERVIEW.md) - A comprehensive guide comparing HarmonyOS TypeNode concepts with Jetpack Compose, including component mappings, state management, and migration strategies.
+
 ## Formatting
 
 To automatically format all samples: Run `./scripts/format.sh`
